@@ -3,11 +3,22 @@
   <img alt="OpenCTV" src="openctv-lockup-light.svg" height="48">
 </picture>
 
-**Find the first place a CTV ad transaction stops agreeing with itself.**
+**Delivery, measurement and identity for connected TV, out in the open.**
 
-One streaming ad break passes through an ad server, a stitcher, a manifest, a player and a stack of beacons, and each keeps its own record. OpenCTV lines those records up as one transaction, finds the earliest point where they diverge, and explains what that costs in delivery, measurement and billing.
+Open tools and open data for connected TV advertising. A streaming ad break passes through an ad server, a stitcher, a manifest, a player and the beacons that count it, and each keeps its own record. OpenCTV checks that chain against its own specifications, publishes what it finds with the code to rerun it, and builds open tools that show where the records first stop agreeing.
 
-### Components, in shipping order
+### Published findings
+
+| Topic | What it found | Code and data |
+| --- | --- | --- |
+| VAST player conformance | Six open-source clients checked against 108 requirements of VAST 4.3 | [methodtrace/2026-vast-client-conformance](https://github.com/methodtrace/2026-vast-client-conformance) |
+| Household identity | How fast stored household assignments go out of date, from 18 years of public records | [methodtrace/2026-stale-household-assignments](https://github.com/methodtrace/2026-stale-household-assignments) |
+| Dynamic ad insertion | When trigger timing changes which policy looks better | [methodtrace/2026-dai-timing](https://github.com/methodtrace/2026-dai-timing) |
+| Live ad pods | The seconds in a live break that no amount of demand can fill | [methodtrace/2026-pod-unfilled-seconds](https://github.com/methodtrace/2026-pod-unfilled-seconds) |
+
+All four, in plain language: [openctv.org/findings](https://openctv.org/findings/)
+
+### Tools, in shipping order
 
 | Repo | Status | What it does |
 | --- | --- | --- |
@@ -21,4 +32,4 @@ Releases ship when they install clean, the quickstart works and the tests pass. 
 
 [openctv.org](https://openctv.org) · hello@openctv.org
 
-Founded and maintained by [Prashant Chaudhary](https://prashantchaudhary.com). Sister project: [ReachPost](https://reachpost.org). Apache-2.0 for code, CC-BY-4.0 for the library, schemas and fixtures. Not affiliated with any standards organization.
+Founded and maintained by [Prashant Chaudhary](https://openctv.org/about/), Santa Clara, California. Sister project: [ReachPost](https://reachpost.org). Apache-2.0 for code, CC-BY-4.0 for the library, schemas and fixtures. Not affiliated with any standards organization.
