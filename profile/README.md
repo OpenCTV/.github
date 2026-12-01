@@ -21,4 +21,4 @@ Releases ship when they install clean, the quickstart works and the tests pass. 
 
 [openctv.org](https://openctv.org) · hello@openctv.org
 
-Maintained by [Prashant Chaudhary](https://prashantchaudhary.com). Sister project: [ReachPost](https://reachpost.org). Apache-2.0 for code, CC-BY-4.0 for the library, schemas and fixtures. Not affiliated with any standards organization.
+Founded and maintained by [Prashant Chaudhary](https://prashantchaudhary.com). Sister project: [ReachPost](https://reachpost.org). Apache-2.0 for code, CC-BY-4.0 for the library, schemas and fixtures. Not affiliated with any standards organization.
