@@ -3,11 +3,20 @@
   <img alt="OpenCTV" src="openctv-lockup-light.svg" height="48">
 </picture>
 
-**Delivery, measurement and identity for connected TV, out in the open.**
+**CTV runs better in the open.**
 
-Open tools and open data for connected TV advertising. A streaming ad break passes through an ad server, a stitcher, a manifest, a player and the beacons that count it, and each keeps its own record. OpenCTV checks that chain against its own specifications, publishes what it finds with the code to rerun it, and builds open tools that show where the records first stop agreeing.
+Every company that handles a streaming TV ad keeps its own record. When the records disagree, someone waits to be paid. OpenCTV builds open tools and data that show what ran.
 
-### Published findings
+### In progress, not yet released
+
+| Project | What it does |
+| --- | --- |
+| Ad Break Lens | Checks the ad breaks in a streaming manifest and points to the lines that need attention. DASH first, then HLS |
+| DASH ad insertion catalog | Publicly documented DASH ad insertion issues, grouped by mechanism, each with its sources |
+| CTV supply market view | Which apps and channels sell ads, through which sellers, from public app-ads.txt and sellers.json files |
+| [Local Source Identification](https://openctv.org/lsi/) | A draft specification for checking that a stream sold as a local TV station belongs to that station |
+
+### Published, with code and data
 
 | Topic | What it found | Code and data |
 | --- | --- | --- |
@@ -18,18 +27,8 @@ Open tools and open data for connected TV advertising. A streaming ad break pass
 
 All four, in plain language: [openctv.org/findings](https://openctv.org/findings/)
 
-### Tools, in shipping order
-
-| Repo | Status | What it does |
-| --- | --- | --- |
-| `divergence-library` | In progress | How CTV ad transactions go wrong, plus the shared schemas |
-| `hls-manifest-diff` | Next | Compare two HLS manifests by meaning, not text |
-| `stream-fixtures` | Planned | Reproducible broken streams, each tied to a library entry |
-| `cuechain` | Planned | One ad break signal, followed across every cue |
-| `openctv` | Planned | One command, one report, one evidence chain |
-
-Releases ship when they install clean, the quickstart works and the tests pass. There are no dates on the roadmap.
+Releases ship when they install clean, the quickstart works and the tests pass.
 
 [openctv.org](https://openctv.org) · hello@openctv.org
 
-Founded and maintained by [Prashant Chaudhary](https://openctv.org/about/), Santa Clara, California. Sister project: [ReachPost](https://reachpost.org). Apache-2.0 for code, CC-BY-4.0 for the library, schemas and fixtures. Not affiliated with any standards organization.
+Founded and maintained by [Prashant Chaudhary](https://openctv.org/about/). Sister project: [ReachPost](https://reachpost.org). Apache-2.0 for code, CC-BY-4.0 for data. Not affiliated with any standards organization.
