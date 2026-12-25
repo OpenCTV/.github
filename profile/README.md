@@ -9,16 +9,16 @@ Every company that handles a streaming TV ad keeps its own record. When the reco
 
 ### Released
 
-| Tool | What it does |
+| Release | What it does |
 | --- | --- |
 | [Ad Break Lens](https://github.com/OpenCTV/adbreaklens) | Checks a DASH manifest for known ad break mistakes, and shows the line and the fix. [Use it in your browser](https://openctv.org/adbreaklens/) or from the command line |
 | [Stream pairs](https://openctv.org/stream-fixtures/) | 12 correct DASH streams, and the same 12 with one fault each, for testing players and checkers |
+| [DASH ad insertion catalog](https://openctv.org/catalog/) | 493 publicly documented problems with ads in DASH streams, searchable by symptom, each with its sources. [Download the data](https://github.com/OpenCTV/dash-pathology-catalog) |
 
 ### In progress, not yet released
 
 | Project | What it does |
 | --- | --- |
-| DASH ad insertion catalog | Publicly documented DASH ad insertion issues, grouped by mechanism, each with its sources |
 | CTV supply market view | Which apps and channels sell ads, through which sellers, from public app-ads.txt and sellers.json files |
 | [Local Source Identification](https://openctv.org/lsi/) | A draft specification for checking that a stream sold as a local TV station belongs to that station |
 
